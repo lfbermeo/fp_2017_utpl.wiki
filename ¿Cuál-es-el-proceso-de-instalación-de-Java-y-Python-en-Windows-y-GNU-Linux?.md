@@ -1,12 +1,12 @@
-¿Cuál es el proceso de instalación de Java y Python en Windows?
-JAVA 
+ #¿Cuál es el proceso de instalación de Java y Python en Windows?
+#JAVA 
 -Para la instalación de Java en windowns donde  pueden haber diferencias debido a su  sistema operativo ,debemos escoger cual es el indicado para el sistema operativo que usamos para poder descargar uno,vamos al sitio web https://www.java.com/en/download/manual.jsp escogemos una versión que se compatible para nuestro windows y la última versión de java,después que haya cumplido su descarga aparecerá un cuadro donde nos preguntara si queremos ejecutar el programa, seguidamente  aparecerá un mensaje de bienvenida y luego haremos clic en "instalar" para aceptar los términos y condiciones,después  abra un nuevo cuadro donde nos  ofrecerá  instalación de terceros marca la casilla y pulsa "siguiente", posteriormente pulsa siguiente para confirmar la descarga y cuando aparezca un cuadro donde nos diga "cerrar" ahí se finalizó la descarga y luego probamos nuestro programa. 
-PYTHON
+#PYTHON
 -Vamos a la página principal de python, reconoceremos la versión que nos corresponde alsistema operativo windows vamos a descargar la versión 2.7.3 y realizaremos la descarga, posteriormente pulsamos finalizar para confirmar que python esta instalado damos clic en "inicio" y ejecutar, se abrirá y buscamos la carpeta donde se descargo python, hacemos uso del programa.
 
 
-¿Cuál es el proceso de instalación de Java y Python en GNU/Linux?
-JAVA
+#¿Cuál es el proceso de instalación de Java y Python en GNU/Linux?
+#JAVA
 Vaya al link  http://java.com/es y haga clic en el botón Descargar
 -Existen  dos tipos de paquetes de instalación.
 -Java en plataformas Linux
@@ -30,13 +30,13 @@ Los archivos Java se instalan en un directorio denominado jre1.8.0_73 en el dire
 En este ejemplo, se ha instalado en el directorio /usr/java/jre1.8.0_73.
 Suprima el archivo .tar.gz si desea ahorrar espacio en el disco
 
-PYTHON
+#PYTHON
 Revisar la versión de Python que esta instalada por defecto en nuestro sistema operativo linux, lo verificaremos entrando a la consola y escribiendo "Python".
 Una vez conocemos la version de python instalada en nuestro ordenador, procedemos actualizarla a la ultima versión, abrimos el terminal linux y escribimos el comando"sudoapt-get install Python".
 Instalamos la nueva versión en red-hat y fedora, abriendo el terminal y escribiendo "sudo yum install Python"
 Una vez actualizado el python descargamos el entorno del desarrollador IDLE, buscamos en el gestor de software de distribución "Python IDLE" y instalamos el paquete.
 
-Referencias bibliográficas 
+#Referencias bibliográficas 
 ¿Cómo puedo descargar e instalar Java de 32 bits para Linux? (n.d.). Retrieved April 11, 2017, from https://www.java.com/es/download/help/linux_install.xml
 ¿Cómo puedo instalar Java? (n.d.). Retrieved April 11, 2017, from https://www.java.com/es/download/help/download_options.xml
 Python desde Cero - Instalación & Configuración - CODEHERO. (n.d.). Retrieved April 11, 2017, from http://codehero.co/python-desde-cero-instalacion-y-configuracion/
