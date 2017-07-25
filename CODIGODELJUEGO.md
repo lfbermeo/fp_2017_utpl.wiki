@@ -277,7 +277,7 @@ def eliminar_bonus():
     texto_bonus.transparencia = 100
     tiempo_bonus.texto.transparencia = 100
 
-
+#Creacion de la posicion de la estrella
 def crear_emisor(x, y):
     emisor = pilas.actores.Emisor(x, y)
     emisor.rotacion_min = -720
