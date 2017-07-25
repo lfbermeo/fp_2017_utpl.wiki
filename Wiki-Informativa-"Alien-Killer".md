@@ -1,15 +1,19 @@
-Tema: 
-Juego “ALIEN KILLER”
-Objetivos
+https://github.com/lfbermeo/fp_2017_utpl/wiki/CODIGODELJUEGO
+
+#   **Tema:** 
+
+#  **Juego “ALIEN KILLER”**
+
+   **Objetivos**
 -Leer detenidamente  y analizar el manual de funcionamiento para que con ayuda de los diferentes ejemplos no podamos ir guiando para la realización del juego.
 -Realizar el juego en base a los diferentes ejemplos de pilas engine, y a la vez irlo realizando de manera original y entendible para que su funcionamiento sea el correcto.
 -Utilizando nuestros conocimientos obtenidos en clase desarrollar una aplicación de entretenimiento didáctica  y de fácil comprensión.
 
-Marco Teórico 
+##  Marco Teórico 
 Un juego es un software que tiene la finalidad de entretener a su usuario. La historia de los juegos se remonta a los inicios de la programación de computadoras, siendo principal motivo para la evolución de la informática. Para la elaboración de mi juego utilice el software “Pilas engine” que es una plataforma que está dirigido a personas que comienzan a programar videojuegos y quieren lograr resultados sorprendentes y divertidos en poco tiempo. Funciona en Windows, Gnu/Linux y Mac OS X [].
 Es importante mencionar que pilas engine contiene un entorno con un nivel de dificultad mínimo convirtiéndolo en una herramienta práctica  y de fácil comprensión para el programador. Valiéndome de fuentes de consulta como lo son los libros e internet pude cumplir con los principales objetivos planteados obteniendo grandiosos resultados y fortaleciendo mi conocimiento personal.
 
-Desarrollo de la Propuesta
+## **Desarrollo de la Propuesta**
 El juego Alien Killer lo desarrolle valiéndome de ejemplos encontrados en el software pilas y personalizándolos a mi gusto personal.
 1ro. La función Menú la utilizo para poder poner opciones que interactúen en el juego, para realizar esto utilizo una función llamada “menú” la cual la inicializo como un actor de pilas, de esta manera me da las opciones de poder modificarla como yo quiera. Al finalizar el juego me aparece un menú de salida el cual lo ubicamos al final del juego.
 2do. Hice el llamado de las librerías “Import pilas”: me sirve para llamar a todas la funciones y comandos que se utilizan en pilas, “Import random”: me sirve para habilitar las funciones de generar objetos y valores aleatoriamente  “Import randrange”: se utiliza para generar  rangos de objetivos aleatorios.
@@ -19,15 +23,15 @@ El juego Alien Killer lo desarrolle valiéndome de ejemplos encontrados en el so
 6to. La función “Fin de juego” sirve prácticamente para indicarnos con un mensaje introducido por teclado que el juego término y hemos ganado. Utilice una variable de interrogación para realizar una pregunta si el tiempo acaba y no hemos tenido ninguna colisión presentamos un mensaje en pantalla diciéndonos que gánanos, sino un menaje que perdimos y nuestro puntaje obtenido.
 7to. La última función que es importante mencionar es la de “aumentar dificultad” para realizar esta función utilice variables globales como son los enemigos, el temporizador, la zona segura. Cuando el tiempo de juego sea menor o igual a 5 la velocidad de generación de enemigos aumentara, complicando aún más el nivel si logran sobrevivir a lo oleada final la recompensa será la victoria.
 
-Manuel de funcionamiento del juego
+## **Manuel de funcionamiento del juego**
 Al abrir el juego nos saldrá una pantalla donde estará el nombre de mi juego “Alien Killer” y dos opciones que son “Iniciar juego” “Nivel 2” y “Salir”, el juego iniciará cuando demos clic en el texto que dice “Iniciar juego”, luego aparecerá la nave y seguidamente los enemigos y con el mouse de nuestro equipo o computadora  daremos clic dirigido a los enemigos que son extraterrestres de color verde. 
 Luego aleatoriamente se irá sumando el puntaje de nuestro juego e irá aumentado cuando aparezca un enemigo  con estrella en el tiempo, el nivel 2 se iniciará cuando en la pantalla del juego saldrá un texto donde dice “Dificultad aumentada” y el tiempo sea de 15 segundos y los enemigos aparezcan más rápido dirigidos a nuestra nave, a la vez nuestro temporizador y tiempo irá transcurriendo en 30 segundos de juego, pero si el enemigo llega a donde se encuentra la nave “Perderemos”, pero si concluimos con el tiempo estimado del temporizador hemos “Ganado” el juego realizado. Podemos hacer uso del juego las veces que deseemos tanto para el primer y segundo nivel  y se reiniciará desde cero el puntaje. 
 
-Conclusiones
+## **Conclusiones**
 Mediante la realización de este proyecto de  creación de un juego en una plataforma un poco compleja, llegue a la conclusión que si tomamos en práctica el hábito de lectura  se nos hará más fácil de entender y facilitará  la creación del juego de manera correcta y poniendo en práctica  todo lo  aprendido en cada una de las clases de fundamentos de programación, para que con ello lleguemos a la finalización del juego con éxito.
 Es importante concluir que la vinculación con proyectos de este tipo familiarizan al estudiante con la programación, lo que facilita su aprendizaje y sobre todo a desarrollar ese aprecio por el mundo de la programación.
 
-Anexos
+ ## **Anexos**
 ![](https://lh3.googleusercontent.com/ShTggAgb3icRVbn_t_dxwda2T5rloCKXCG97pwoDOBAgiirZdjzs_KOodfuPGRqGILQvas4Z0vPbfOV0ajoQTFruTQKboBZJpsvpfmHm8i08kzvUNR_u6vsUsyiv6RtDA5LvHdB5-_w5TunSZZwzS0Xuv3nR-d28GrVhUcFisMy2Jy_v3Ars0D2Ds5MelGFyBbvVYfOJj716P9liimsEyg6pJenQbtzOVUi6tZbECCT2bs55DNt23WPS_lAELS-R_jCHvwewJ9uKkeKTNFNPhAhkuwv2f984tpSx3ES9rwT_fZZajzm-pR0BIsQwKHwapjrurArXb55Tn2P5JGJbzuTXZKyQdPaO-DFF25yGAxXBtqRW8buQYYaae1R0NWRCaUhm1Ek0fZma9U69zMRfJdvq_Ok9AlLb8FJRGrM5qfquoS1DPO3prhSdbx_9rXzS441Iyjhe0rx-rG7O3Q4ELEZBp4KCCYMin51wdEHj9cvwDWRBQAGrGDiVp-ztnsaxe6DvoTaIQbSv3f3m86t4FlUM1QOxaHhYGFlTSZAD0Z1-uf5flGcGsQI-8HUUnrEyWT8y76f5eqUwX6faOkU9PdF2IazzJfkPnnq8AJQ0meW2Dz2YDfeIHjlF=w1178-h662-no)
 ![](https://lh3.googleusercontent.com/ZpYJv3FV2A_aVHGm0SA_nkc0F4o7dXbyW3tBkBahuGTZ0EFPdQ3Rp2pj7hf-Yf-B711UDxX66oSHDdp0Pg8LZJfA2ibSrXXwMXO4vZaBsZVUFxbyc08uqLBsWNMj0D7Xr9OWK2q6jG7cAV9A4ocDJv75NwdsNDqyX-RwkMaWylQJLEB_T5Z-fBwl04aOpGyPAxbLR03gHloky7kpaaTzGQB6Bc-EbYsyFJCIPXeW0Mwxj_B_vGMDI8Z4LeQrQPmnG3JwSZiGEa49bVuZe5ibaVx1ptoeUFzMJMvAk5pkd8hGBZu-oQnCpG6CXe3MIAID1-rHcHm6a-cRhv6935hy2KG_hih4vPgVnGXfbtg1Jd2RsHLTpUhijG-HwLBsEiLmJO0kWS9CT6p-aTmWmNT2wHK8wvb_CkcRKkb1emtu4mSHrm_Z665MS4VWwT2zs3uQ0FNy_NNoOWGXxlipMg9KNT-L2MytGEAQNT2--bcNy03-P3sjtB01SViXkVHyDprBSfUOvfvL10OYEgSxVZlhn8MuBwBzZNNL3iuIyUoVe6vSZnI2te65_2xpknZs0xsKmO6yJQJeEsaTy1NkPs7X5CEfVyAAYaAwDhhgNQQaIfkQKSR5kHjt=w1178-h662-no)
 ![](https://lh3.googleusercontent.com/DQezYLcDF_hjA6LGjpcZTv0GqqHdSCsCSxvWG4wndj-O9TE7W7wnLdtpQIpBYBXs5YstB2H_slXzlJnWUSyueg35oPJv9zcrhFv9uVZacackeMm8w2kKOBKht02rWQXGbAcoG6IRnWifFBsauWr9704UB1KF2-wpX315DdZg--xdr9MYmDkCWjmitRp0Vu30KFjkeHiu32lfJDnxVzdcKu5CdpeywO63uxdfmzFadQ96PwZ8p1O36dP9jYcq_SODf2N4OkqbKobiAr4ingddixx2hxk4fVy7-qDVG-OtOEw7qB0pWmgkfy1tjh2SsRJORcICajxGpSFfuyeE5Eew9NfzHjxQRamE3nQwPs8le-KA--_EoT6OF4IG0MBpn4a4LvM2dlcOxuBQOBTqtQ3NnsgA05cCetYHOEzh7bVVCmm_XrLrbaeK7hYonElwvj-Ezc3BoSVHjfanIQcNLQd9sz5S7spzhdk7coErB2WiOPladL4yOO2G5usf8u71tCTA1PXCNl6yM_g0i22WzdWQkSXfxL6MZlKQhxeelc18AY0tZk7MsCWGa1OnL0BAPyhqC_4sdkRD2rQ8igQKs4bgaf5s8RN4keGGf7cqG_c43uSz9Xc-hKxN=w1178-h662-no)
